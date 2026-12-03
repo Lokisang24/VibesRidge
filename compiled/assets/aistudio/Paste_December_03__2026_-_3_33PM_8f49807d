@@ -1,0 +1,1038 @@
+# VIBESRIDGE — DYNAMIC VISUAL IDENTITY SYSTEM V1.0 (VR-DTS)
+
+## 1. ROLE AND OBJECTIVE
+
+Act as a senior frontend software engineer, professional UI/UX designer, accessibility specialist, design systems architect and quality assurance engineer.
+
+Implement a comprehensive, production-ready dynamic visual identity and colour theme system across the existing VibesRidge event publishing, discovery, ticketing and verification application.
+
+The application must maintain a premium, formal, modern, energetic and youthful visual identity suitable for music festivals, concerts, corporate conferences, outdoor adventures, nature exploration, cultural events, community gatherings, sports, recreational activities and premium entertainment experiences.
+
+Use the attached reference screenshots as the primary visual design direction. Carefully examine their colour combinations, typography, visual hierarchy, button styling, navigation bars, backgrounds, spacing and overall presentation.
+
+The objective is to create a cohesive, commercially publishable event application that automatically rotates between four carefully selected colour palettes every four minutes while independently respecting the user's preferred light or dark appearance mode.
+
+This is a controlled visual enhancement, not a complete application redesign.
+
+## 2. NON-NEGOTIABLE IMPLEMENTATION REQUIREMENTS
+
+Before writing or modifying code, thoroughly inspect the existing application architecture, frontend framework, styling system, shared components, layouts, theme configurations and application state management.
+
+Preserve all existing working functionality.
+
+Under no circumstances should this implementation remove, weaken, bypass or unnecessarily modify:
+
+- Authentication and authorization.
+- Existing user accounts and sessions.
+- Database schemas and stored records.
+- Event publishing and management workflows.
+- Ticket purchasing and ticket generation.
+- QR code generation and verification.
+- Offline ticket availability.
+- Payment integrations and configurations.
+- Organizer and host dashboards.
+- Administrative privileges.
+- Approved event host permissions.
+- Event-scoped gate staff permissions.
+- Security controls and access restrictions.
+- Backup, restoration and migration functionality.
+- Existing environment variables.
+- Application routing.
+- Existing API endpoints.
+- Existing validation and business logic.
+- Progressive Web Application functionality.
+
+Approved event hosts must retain the ability to verify tickets belonging to their own events. Authorized gate staff must remain restricted to their assigned event scope.
+
+Do not enable disabled payment providers, mock payments, demonstration data, administrative bootstrap functionality or other disabled development features.
+
+Do not introduce paid services, subscriptions, external theme-generation APIs or unnecessary third-party dependencies.
+
+Use the existing technology stack wherever reasonably possible.
+
+Do not introduce unrelated features, refactoring, database migrations or deployment changes.
+
+## 3. OFFICIAL VIBESRIDGE COLOUR PALETTES
+
+Implement exactly four official rotating colour themes, each with independently designed light-mode and dark-mode variants.
+
+These themes must share the same layout, component structure, typography, branding and functionality. Only the relevant visual colour properties should change.
+
+### THEME 01 — DEEP TEAL & CORAL
+
+Brand personality: Professional, adventurous, energetic, balanced and contemporary.
+
+This is the default VibesRidge palette and represents the permanent brand identity.
+
+Light-mode colour definitions:
+
+- Brand primary: #12343B
+- Brand accent: #E76F51
+- Accent surface: #FCE5DC
+- Page background: #F5F9F9
+- Card surface: #FFFFFF
+- Primary text: #12343B
+- Secondary text: #52666B
+- Accessible accent text: #B34029
+- Primary button foreground: #141414
+
+Dark-mode colour definitions:
+
+- Page background: #101F23
+- Card surface: #192E34
+- Elevated surface: #223D43
+- Primary text: #F4F7F7
+- Secondary text: #B6C8CC
+- Brand accent: #FF967A
+- Accessible accent text: #FF967A
+- Accent surface: #392923
+- Border: #345057
+- Primary button foreground: #141414
+
+Deep Teal should communicate professionalism, trust, exploration and nature. Coral should introduce entertainment, excitement and youthful energy.
+
+### THEME 02 — BLACK & CHAMPAGNE GOLD
+
+Brand personality: Luxurious, exclusive, sophisticated, formal and premium.
+
+Light-mode colour definitions:
+
+- Brand primary: #141414
+- Brand accent: #C6A15B
+- Accent surface: #F3E8D2
+- Page background: #FAF9F6
+- Card surface: #FFFFFF
+- Primary text: #141414
+- Secondary text: #606060
+- Accessible accent text: #89651F
+- Primary button foreground: #141414
+
+Dark-mode colour definitions:
+
+- Page background: #101010
+- Card surface: #1E1E1E
+- Elevated surface: #292929
+- Primary text: #F5F2EA
+- Secondary text: #BFBAB0
+- Brand accent: #E2C17F
+- Accessible accent text: #E2C17F
+- Accent surface: #342B1D
+- Border: #454039
+- Primary button foreground: #141414
+
+Black should establish a premium and professional foundation. Champagne Gold should introduce sophistication and exclusivity.
+
+Avoid excessively metallic gradients, shiny effects or visually overwhelming gold surfaces.
+
+### THEME 03 — FOREST & EMERALD
+
+Brand personality: Natural, refreshing, adventurous, trustworthy and sophisticated.
+
+Light-mode colour definitions:
+
+- Brand primary: #102D26
+- Brand accent: #087F5B
+- Accent surface: #DDF5E8
+- Page background: #F5F8F6
+- Card surface: #FFFFFF
+- Primary text: #102D26
+- Secondary text: #52665D
+- Accessible accent text: #087F5B
+- Primary button foreground: #FFFFFF
+
+Dark-mode colour definitions:
+
+- Page background: #0C1B16
+- Card surface: #142B23
+- Elevated surface: #1D382E
+- Primary text: #EDF7F1
+- Secondary text: #B3C9BD
+- Brand accent: #52D6A1
+- Accessible accent text: #52D6A1
+- Accent surface: #193D2D
+- Border: #305043
+- Primary button foreground: #102D26
+
+Deep Forest should represent nature, adventure and exploration. Emerald should provide freshness, energy and confidence.
+
+Promotional green colours must remain distinguishable from actual success and ticket verification states through explicit labels, icons and component styling.
+
+### THEME 04 — MIDNIGHT & ELECTRIC PURPLE
+
+Brand personality: Modern, energetic, youthful, innovative and entertainment-focused.
+
+Light-mode colour definitions:
+
+- Brand primary: #10121C
+- Brand accent: #6938D3
+- Accent surface: #E8DBFF
+- Page background: #F8F7FC
+- Card surface: #FFFFFF
+- Primary text: #10121C
+- Secondary text: #626477
+- Accessible accent text: #6938D3
+- Primary button foreground: #FFFFFF
+
+Dark-mode colour definitions:
+
+- Page background: #10101B
+- Card surface: #1D1B2C
+- Elevated surface: #28253B
+- Primary text: #F5F3FA
+- Secondary text: #BDB8CE
+- Brand accent: #BA9AFF
+- Accessible accent text: #BA9AFF
+- Accent surface: #30234B
+- Border: #413951
+- Primary button foreground: #10121C
+
+Midnight should communicate professionalism and technological sophistication. Electric Purple should introduce creativity, excitement and entertainment energy.
+
+Avoid excessive neon effects, nightclub-style interfaces or visually distracting gradients.
+
+Treat all supplied colour definitions as design baselines. Calculate and verify their accessibility contrast ratios. Derive additional hover, pressed, focus, disabled, muted and border tokens where necessary.
+
+Document any adjustments required for accessibility.
+
+## 4. AUTOMATIC COLOUR THEME ROTATION
+
+Implement a continuous, deterministic automatic theme rotation system.
+
+The rotation sequence must be:
+
+1. Deep Teal & Coral.
+2. Black & Champagne Gold.
+3. Forest & Emerald.
+4. Midnight & Electric Purple.
+5. Return to Deep Teal & Coral.
+6. Repeat continuously.
+
+Each colour palette must remain active for four minutes, equivalent to 240,000 milliseconds.
+
+The complete rotation cycle must last sixteen minutes.
+
+The intended timeline is:
+
+- Minute 00–04: Deep Teal & Coral.
+- Minute 04–08: Black & Champagne Gold.
+- Minute 08–12: Forest & Emerald.
+- Minute 12–16: Midnight & Electric Purple.
+- Minute 16–20: Deep Teal & Coral.
+- Continue repeating indefinitely while automatic rotation remains enabled.
+
+Automatic rotation must be enabled by default for fresh installations.
+
+The automatic rotation system must:
+
+- Work in both light and dark appearance modes.
+- Preserve the user's selected appearance mode.
+- Continue consistently across all application pages.
+- Continue correctly after refreshing the application.
+- Preserve the rotation position after closing and reopening the application.
+- Correctly account for elapsed time while the browser is suspended or the application is in the background.
+- Work completely offline.
+- Avoid creating duplicate timers.
+- Avoid resetting when unrelated components render.
+- Avoid resetting when appearance mode changes.
+- Avoid resetting during normal navigation.
+- Avoid reloading the application.
+- Avoid interrupting user interactions.
+- Avoid unnecessary network requests.
+- Avoid unnecessary CPU or memory consumption.
+
+Use a centralized, persisted rotation anchor timestamp and elapsed-time calculations rather than relying exclusively on an incrementing interval counter.
+
+The active theme should be calculated using the elapsed time divided by the four-minute rotation duration, with the resulting index mapped to the four available themes.
+
+When the application resumes, becomes visible or is reopened, immediately reconcile the active palette against the elapsed time.
+
+Account for browser timer throttling and suspended execution. Do not claim that a backgrounded browser will visually update at an exact time when execution is suspended; instead, restore the correct palette immediately upon resumption.
+
+Implement appropriate lifecycle cleanup for timers, event listeners and subscriptions.
+
+Only one centralized theme rotation controller should exist throughout the application.
+
+## 5. USER-CONTROLLED APPEARANCE SETTINGS
+
+Create or enhance an Appearance section within the existing Settings or Profile interface.
+
+Provide two independently controlled preference categories.
+
+### Appearance Mode
+
+Allow users to select:
+
+- Light Mode.
+- Dark Mode.
+- System Default.
+
+Light Mode must always use the light-mode variant of the currently selected colour palette.
+
+Dark Mode must always use the dark-mode variant of the currently selected colour palette.
+
+System Default must follow the operating system or browser colour-scheme preference.
+
+When the user explicitly selects Light Mode or Dark Mode, respect that preference until the user changes it.
+
+Automatic colour rotation must never override or automatically switch the selected appearance mode.
+
+### Colour Theme
+
+Allow users to select:
+
+- Automatic Rotation — changes every four minutes.
+- Deep Teal & Coral.
+- Black & Champagne Gold.
+- Forest & Emerald.
+- Midnight & Electric Purple.
+
+When the user selects a specific colour theme, disable automatic rotation and lock the application to the selected palette.
+
+When the user selects Automatic Rotation again, re-enable the rotation system with a documented and consistent resume behavior.
+
+Present the available themes using clean colour swatches and clearly readable labels.
+
+Persist appearance preferences and theme preferences locally using the application's existing preference storage mechanism or an appropriately namespaced local storage implementation.
+
+Preferences must survive:
+
+- Page refreshes.
+- Application navigation.
+- Sign-out.
+- Application restart.
+- Browser restart, where persistent storage is available.
+- Offline usage.
+
+Handle unavailable, corrupted or blocked preference storage gracefully.
+
+Do not introduce database schema changes solely to implement appearance preferences.
+
+## 6. CENTRALIZED DESIGN TOKEN ARCHITECTURE
+
+Create a centralized, reusable and maintainable semantic design-token system.
+
+Use CSS custom properties, the existing theme provider or an equivalent mechanism appropriate to the current technology stack.
+
+Define reusable semantic tokens for:
+
+- Page background.
+- Primary surface.
+- Secondary surface.
+- Elevated surface.
+- Primary text.
+- Secondary text.
+- Muted text.
+- Brand primary.
+- Brand accent.
+- Accessible accent text.
+- Accent surface.
+- Primary button background.
+- Primary button foreground.
+- Button hover.
+- Button pressed.
+- Button disabled.
+- Border.
+- Divider.
+- Focus ring.
+- Navigation active state.
+- Overlay.
+- Shadow.
+- Success foreground and background.
+- Warning foreground and background.
+- Error foreground and background.
+- Information foreground and background.
+
+All shared application components must consume these semantic tokens instead of independently hardcoding theme colours.
+
+Apply the active palette and appearance mode globally at the application root.
+
+Theme changes must not cause components to remount, reset application state, lose form values or reload pages.
+
+Avoid redundant theme implementations, duplicated colour definitions and inconsistent styling across different application sections.
+
+Where the existing code contains hardcoded monochrome colours, carefully replace appropriate values with semantic theme tokens.
+
+Do not replace fixed functional colours, event imagery or QR code colours with rotating brand colours.
+
+## 7. VISUAL DESIGN IMPLEMENTATION GUIDELINES
+
+Follow the attached design references closely.
+
+The overall visual direction must remain:
+
+- Premium.
+- Minimalist.
+- Formal.
+- Contemporary.
+- Energetic.
+- Spacious.
+- Consistent.
+- Commercially presentable.
+- Easy to navigate.
+
+Avoid making the application look like a generic AI-generated website.
+
+Do not introduce unnecessary glassmorphism, excessive shadows, decorative animations, neon outlines, oversized gradients, floating decorations or visually overwhelming colour usage.
+
+Use colour strategically.
+
+Follow an approximate 60–30–10 colour distribution principle:
+
+- 60% neutral backgrounds, surfaces and whitespace.
+- 30% structural colours, typography and supporting visual elements.
+- 10% accent colours, primary buttons and highlights.
+
+This is a design guideline, not a strict mathematical pixel allocation.
+
+### 7.1 Navigation Bar
+
+Preserve the existing navigation layout, logo proportions, spacing, responsiveness and functionality.
+
+Retain existing navigation items, including Events, My Tickets, Payments, Host, Gate and Sign In, subject to the application's existing authorization rules.
+
+In light mode:
+
+- Use white for the navigation bar surface.
+- Apply the active palette's brand primary colour to the existing VR monogram.
+- Display “Vibes” using the brand primary colour.
+- Display “Ridge” using the accessible accent text colour.
+- Use neutral or brand-primary text for inactive navigation items.
+- Use the accessible accent colour for the active navigation indicator or underline.
+- Apply the brand primary colour to the Sign In button.
+- Use white text inside the Sign In button.
+
+In dark mode:
+
+- Apply the active palette's dark card surface to the navigation bar.
+- Use light primary text for the VR monogram.
+- Display “Vibes” using light primary text.
+- Display “Ridge” using the dark-mode accent colour.
+- Apply accessible active navigation indicators.
+- Use a clearly distinguishable Sign In button.
+- Maintain appropriate contrast between the navigation bar and main page background.
+
+Preserve the existing navigation functionality.
+
+Do not expose protected routes or restricted functionality as a consequence of visual modifications.
+
+### 7.2 Homepage Hero Section
+
+Maintain the clean, spacious and professional homepage hero shown in the reference screenshots.
+
+Preserve the existing typography, visual hierarchy, central alignment, generous whitespace, responsive behavior and functional buttons.
+
+Use the active theme's page background.
+
+Retain the official slogan:
+
+DISCOVER. EXPLORE. EXPERIENCE.
+
+Display the slogan using restrained letter spacing and an appropriately contrasted colour.
+
+Retain the existing main headline:
+
+Live events across Lesotho, verified at the gate.
+
+Apply the active brand primary colour in light mode, or primary text colour in dark mode, to:
+
+“Live events across Lesotho,”
+
+Apply the accessible accent text colour to:
+
+“verified at the gate.”
+
+The accented headline must remain readable in all eight theme combinations.
+
+Preserve the existing descriptive content and functionality. Do not introduce unverified claims regarding payment availability, offline capabilities or other features.
+
+Retain the existing subtle background grid where present.
+
+Adapt the grid using a low-contrast, theme-aware decorative border colour so it does not interfere with readability.
+
+Maintain the existing hero actions:
+
+- Explore Events.
+- Host an Event.
+- Install App.
+
+Do not remove or alter their underlying behavior.
+
+### 7.3 Primary Action Buttons
+
+Apply the active theme accent colour to promotional and primary actions, including:
+
+- Explore Events.
+- Get Tickets.
+- Buy Tickets.
+- Continue.
+- Publish Event.
+- Save Changes.
+- Relevant confirmation actions.
+
+Use the defined primary button foreground colour for each theme.
+
+For Deep Teal & Coral and Black & Champagne Gold light-mode themes, use dark button text to maintain sufficient contrast.
+
+For Forest & Emerald and Midnight & Electric Purple light-mode themes, use the specified white button text.
+
+Use appropriate dark foreground colours on the brighter dark-mode accent buttons.
+
+Maintain consistent button heights, border radii, typography, padding, icon alignment and spacing.
+
+Provide accessible hover, pressed, keyboard-focus, loading and disabled states.
+
+Destructive actions must continue using semantic error colours rather than rotating brand accents.
+
+Payment-provider-specific branding must remain intact where required.
+
+### 7.4 Secondary Action Buttons
+
+For secondary actions such as Host an Event, Install App, Cancel, Back and View Details:
+
+- Use transparent or neutral surface backgrounds.
+- Use appropriately contrasted outlines.
+- Use primary text or accessible accent text.
+- Maintain clear visual differentiation from primary actions.
+- Preserve existing icons and functionality.
+- Maintain consistent button proportions.
+
+Avoid excessive filled accent buttons competing for the user's attention.
+
+### 7.5 Homepage Statistics Strip
+
+Preserve the existing homepage statistics and labels, including:
+
+- Live Events.
+- Districts Active.
+- Verified Hosts.
+- Check-in Mode.
+
+Use the current theme's accent surface as the statistics-strip background.
+
+Apply the following light-mode backgrounds:
+
+- Deep Teal & Coral: #FCE5DC.
+- Black & Champagne Gold: #F3E8D2.
+- Forest & Emerald: #DDF5E8.
+- Midnight & Electric Purple: #E8DBFF.
+
+In dark mode, use the corresponding theme-specific dark accent surface.
+
+Apply appropriately contrasted typography.
+
+Use subtle separators rather than thick black borders.
+
+Maintain consistent spacing and alignment between statistics.
+
+Preserve the existing real statistics and underlying data sources.
+
+Never introduce fabricated statistics, fake users, mock hosts or artificial event counts.
+
+### 7.6 Event Cards and Event Discovery Interface
+
+Event photography, posters and authentic event content should provide most of the application's additional visual excitement.
+
+In light mode:
+
+- Use white event card surfaces.
+- Apply subtle borders and restrained shadows.
+- Use brand-primary text for event titles.
+- Use neutral secondary text for dates and locations.
+- Use accessible accent colours for appropriate event categories and links.
+- Use accent-filled primary ticket-purchase buttons.
+
+In dark mode:
+
+- Use the current theme's dark card surface.
+- Apply subtle theme-aware borders.
+- Use light primary text for event titles.
+- Use accessible secondary text for supporting information.
+- Use the dark-mode accent for promotional actions.
+
+Preserve existing event images, posters, image aspect ratios, image loading behavior and event card functionality.
+
+Do not recolour, tint, distort or apply rotating colour filters to event posters or photographs.
+
+Do not introduce fictional events, fabricated prices, fake attendance figures or artificial promotional information.
+
+Maintain a visually consistent event browsing experience across all four themes.
+
+### 7.7 Search, Categories and Filters
+
+Apply centralized theme-aware styling to existing:
+
+- Search fields.
+- Category selectors.
+- Date filters.
+- District selectors.
+- Location filters.
+- Event-type filters.
+- Dropdown menus.
+- Sorting controls.
+- Search results.
+- Filter reset actions.
+
+Use accent surfaces and accessible accent text for selected filters.
+
+Inactive controls should remain visually neutral.
+
+Ensure selected states can be identified through indicators, icons, borders or labels rather than colour alone.
+
+Maintain consistent input heights, rounded corners, padding and typography.
+
+Preserve all existing filter logic and search functionality.
+
+### 7.8 Forms, Dialogs and Dashboards
+
+Apply the semantic design system consistently across all application pages and components, including:
+
+- Authentication screens.
+- Registration forms.
+- Account recovery screens.
+- User profiles.
+- Settings.
+- Host dashboards.
+- Event creation forms.
+- Event editing forms.
+- Payment pages.
+- Ticket management pages.
+- Administrative screens.
+- Gate verification screens.
+- Modals.
+- Confirmation dialogs.
+- Dropdown menus.
+- Notification banners.
+- Toast messages.
+- Loading indicators.
+- Skeleton loaders.
+- Empty states.
+- Error states.
+
+Preserve entered form values, open dialogs, validation states, scroll positions and navigation history during theme transitions.
+
+Operational interfaces, payment screens and administrative dashboards should use accent colours more conservatively than the public event discovery interface.
+
+Keep these screens clean, readable and operationally focused.
+
+### 7.9 Mobile Navigation
+
+Apply theme-aware colours to the existing mobile navigation interface.
+
+Where applicable:
+
+- Use neutral or theme-specific surface backgrounds.
+- Use the accessible accent colour for the active navigation item.
+- Use neutral secondary colours for inactive items.
+- Preserve readable labels and recognizable icons.
+- Maintain appropriate touch target sizes.
+- Preserve existing navigation behavior.
+
+Do not introduce navigation items or restructure the application without a functional requirement.
+
+### 7.10 QR Tickets and Gate Verification
+
+QR code readability and verification reliability are non-negotiable.
+
+Always render QR codes using:
+
+- Black foreground modules.
+- White backgrounds.
+- Appropriate quiet zones.
+- High-contrast presentation.
+
+Do not rotate QR code foreground or background colours.
+
+Do not apply filters, animations, gradients, opacity effects or decorative elements that could reduce QR code readability.
+
+Maintain QR code readability in both light and dark modes.
+
+The gate verification interface must prioritize operational clarity and reliability.
+
+Ensure valid, invalid, duplicate, revoked, pending and offline verification states remain clearly distinguishable.
+
+Do not alter scanning logic, camera permissions, QR verification logic, ticket validation rules or authorization restrictions.
+
+## 8. PERMANENT FUNCTIONAL STATUS COLOURS
+
+Functional status colours must remain independent of the rotating brand palette.
+
+They may adapt to light and dark appearance modes for accessibility, but must not change meaning or appearance merely because a brand palette rotates.
+
+Light-mode functional colour baseline:
+
+- Success / valid: #15803D.
+- Error / invalid: #DC2626.
+- Warning / pending: #B45309.
+- Information: #2563EB.
+
+Dark-mode functional colour baseline:
+
+- Success / valid: #4ADE80.
+- Error / invalid: #F87171.
+- Warning / pending: #FBBF24.
+- Information: #60A5FA.
+
+Use appropriate foregrounds, backgrounds, borders, icons and explicit text labels.
+
+Examples:
+
+- Valid ticket: Green with a check icon and a clear valid-ticket label.
+- Invalid ticket: Red with an error icon and an explicit invalid-ticket message.
+- Duplicate ticket: An appropriate warning or error presentation with an explicit duplicate-ticket message.
+- Pending payment: Amber with a pending-payment label.
+- Failed payment: Red with a clear failure message.
+- Verified host: Green with an appropriate verification icon.
+- Informational notification: Blue with an information icon.
+
+Never rely solely on colour to communicate a status.
+
+Ensure promotional colours remain visually and semantically distinguishable from security-related and operational status colours.
+
+## 9. ANIMATIONS AND THEME TRANSITIONS
+
+Automatic theme changes must feel subtle, premium, elegant and intentional.
+
+Use a smooth colour transition lasting approximately 350–500 milliseconds.
+
+Animate only appropriate colour-related properties, such as:
+
+- Background colour.
+- Text colour.
+- Border colour.
+- Decorative shadow colour.
+- Appropriate SVG fill colours.
+- Appropriate SVG stroke colours.
+
+Do not animate:
+
+- Layout dimensions.
+- Font sizes.
+- Component positions.
+- Page structure.
+- QR code colours.
+- Ticket verification status colours.
+- Event images.
+- Video content.
+- Form values.
+- Critical operational indicators.
+
+Avoid global transition-all rules.
+
+Avoid page flashes, flickering, abrupt brightness changes, layout shifts and temporary unreadable states.
+
+Ensure intermediate transition states remain sufficiently readable.
+
+Respect the user's prefers-reduced-motion preference.
+
+When reduced motion is enabled, disable unnecessary colour animations and apply theme changes immediately or through an appropriately reduced transition.
+
+Do not introduce a visible countdown timer.
+
+Do not introduce theme-change notifications, popups, sound effects or interruptions every four minutes.
+
+Theme rotation must occur quietly without distracting the user.
+
+## 10. RESPONSIVE DESIGN REQUIREMENTS
+
+Maintain excellent usability and visual consistency across:
+
+- Small Android phones.
+- Larger smartphones.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+- Installed Progressive Web Application windows.
+
+Preserve existing responsive breakpoints and layout behavior.
+
+Verify that all eight theme and appearance combinations work correctly at representative screen sizes.
+
+Prevent:
+
+- Horizontal scrolling.
+- Text overflow.
+- Clipped buttons.
+- Navigation wrapping.
+- Unnecessary layout shifts.
+- Hidden controls.
+- Keyboard-related visibility problems.
+- Overlapping elements.
+- Inconsistent spacing.
+- Unreadable typography.
+
+Maintain appropriate touch target sizes and sufficient separation between interactive elements.
+
+Ensure that opening the mobile keyboard does not hide essential form controls.
+
+Do not introduce unnecessary layout changes merely to accommodate colour themes.
+
+## 11. ACCESSIBILITY REQUIREMENTS
+
+Target WCAG 2.2 AA accessibility.
+
+Verify all relevant text, interactive elements and visual indicators against appropriate contrast requirements.
+
+Required contrast targets include:
+
+- At least 4.5:1 for normal-sized text.
+- At least 3:1 for qualifying large text.
+- At least 3:1 for applicable non-text UI component boundaries and visual indicators.
+
+Ensure:
+
+- Clearly visible keyboard focus indicators.
+- Proper semantic labels.
+- Screen-reader compatibility.
+- Accessible form validation.
+- Accessible status communication.
+- Reduced-motion support.
+- Readable links and navigation controls.
+- Appropriate disabled-state differentiation.
+- Readable placeholder text where applicable.
+- Accessible modal dialogs.
+- Accessible button states.
+
+Test all eight combinations:
+
+1. Deep Teal & Coral — Light Mode.
+2. Deep Teal & Coral — Dark Mode.
+3. Black & Champagne Gold — Light Mode.
+4. Black & Champagne Gold — Dark Mode.
+5. Forest & Emerald — Light Mode.
+6. Forest & Emerald — Dark Mode.
+7. Midnight & Electric Purple — Light Mode.
+8. Midnight & Electric Purple — Dark Mode.
+
+Do not use decorative coral or champagne gold directly as small text on white backgrounds when contrast is insufficient.
+
+Use the supplied accessible accent text variants or derive suitable alternatives.
+
+Do not assume the supplied palette automatically satisfies all accessibility requirements.
+
+Measure contrast ratios and document any necessary adjustments.
+
+## 12. BRANDING, LOGO AND APPLICATION ICONS
+
+Preserve the existing official VR monogram and VibesRidge wordmark.
+
+Do not generate, redraw or replace the existing logo design.
+
+The in-app VR logo and wordmark may adapt their foreground and accent colours to the currently selected theme.
+
+In light mode:
+
+- VR monogram: Brand primary colour.
+- Vibes: Brand primary colour.
+- Ridge: Accessible accent text colour.
+
+In dark mode:
+
+- VR monogram: Appropriate light primary text colour.
+- Vibes: Appropriate light primary text colour.
+- Ridge: Current dark-mode accent colour.
+
+Maintain consistent logo proportions, alignment, typography, spacing and recognizability.
+
+Permanent application branding assets must remain consistent.
+
+Do not rotate the installed application icon, manifest icons, favicon or other fixed identity assets every four minutes.
+
+Use Deep Teal & Coral as the default permanent brand identity for fixed visual assets where compatible with existing branding requirements.
+
+Do not unnecessarily modify application identifiers, manifest identity, service worker behavior, installation configuration or caching mechanisms.
+
+Preserve existing PWA installation functionality.
+
+## 13. PERFORMANCE AND RELIABILITY
+
+The dynamic theme system must remain lightweight, efficient and suitable for low-end Android devices.
+
+Implementation requirements:
+
+- One centralized theme controller.
+- One managed rotation scheduling mechanism.
+- No unnecessary network requests.
+- No external theme-generation APIs.
+- No unnecessary background polling.
+- No memory leaks.
+- No duplicate event listeners.
+- No unnecessary application re-renders.
+- No unnecessary component remounting.
+- No full-page refreshes.
+- No loss of scroll position.
+- No loss of form values.
+- No loss of application state.
+- No interruption to active user sessions.
+- No increased security exposure.
+- No recurring operating costs.
+
+Apply persisted appearance and colour preferences as early as safely possible during application startup to minimize flashing of incorrect colours.
+
+Handle missing or invalid stored preferences gracefully.
+
+Use Deep Teal & Coral as the fallback palette.
+
+Ensure automatic rotation and manual theme switching remain functional without internet access.
+
+## 14. TESTING AND ACCEPTANCE CRITERIA
+
+Implement automated tests wherever supported by the existing application architecture and testing framework.
+
+Use fake timers, simulated timestamps or an injectable clock to test four-minute rotation boundaries without unnecessarily waiting in real time.
+
+Perform regression testing to ensure existing application functionality remains unaffected.
+
+Verify and report each of the following acceptance criteria:
+
+1. Fresh installation starts with Deep Teal & Coral.
+2. Automatic rotation is enabled by default.
+3. The first rotation boundary occurs after four minutes.
+4. All four palettes follow the correct sequence.
+5. Deep Teal & Coral returns after sixteen minutes.
+6. Rotation works correctly in Light Mode.
+7. Rotation works correctly in Dark Mode.
+8. User-selected appearance remains unchanged during automatic rotation.
+9. System appearance mode follows the operating system preference.
+10. Selecting a fixed palette disables automatic rotation.
+11. Re-enabling automatic rotation works correctly.
+12. Appearance preferences survive page refreshes.
+13. Theme preferences survive application restarts.
+14. Navigation does not reset the rotation position.
+15. Appearance switching does not reset the rotation position.
+16. Background suspension and resumption reconcile elapsed time correctly.
+17. Offline automatic rotation works correctly.
+18. Offline manual palette switching works correctly.
+19. Form values remain intact during automatic transitions.
+20. Open dialogs remain open during transitions.
+21. Existing scroll positions remain intact.
+22. Existing user sessions remain unaffected.
+23. Existing registration and authentication workflows remain operational.
+24. QR codes remain black and white and retain appropriate quiet zones.
+25. QR ticket scannability remains unaffected.
+26. Verification status colours remain unchanged during brand palette rotation.
+27. Existing ticket purchasing workflows remain operational under their current configuration.
+28. Existing payment workflows and disabled-provider restrictions remain unchanged.
+29. Existing organizer and host workflows remain operational.
+30. Approved hosts retain event-scoped ticket verification privileges.
+31. Gate staff remain restricted to assigned events.
+32. Existing administrative access restrictions remain enforced.
+33. No environment variables are modified.
+34. No database records are modified by theme switching.
+35. No unnecessary database schema changes are introduced.
+36. All eight theme combinations satisfy applicable accessibility requirements.
+37. Reduced-motion preferences are respected.
+38. Mobile responsive layouts remain intact.
+39. Tablet responsive layouts remain intact.
+40. Desktop responsive layouts remain intact.
+41. Mobile keyboard behavior remains correct.
+42. Event images remain unchanged during rotation.
+43. Fixed application icons remain unchanged during rotation.
+44. No duplicate theme timers or listeners exist.
+45. No new console errors occur.
+46. No new security vulnerabilities are introduced by the implementation.
+47. The production build completes successfully.
+48. Existing offline functionality and PWA installation behavior remain operational.
+
+Classify every acceptance criterion using one of the following statuses:
+
+- PASS — Successfully verified.
+- FAIL — Tested but did not meet the requirement.
+- NOT VERIFIED — Insufficient evidence or testing was not performed.
+
+Do not report unperformed tests as PASS.
+
+Do not claim physical-device testing, actual QR scanning, payment verification or accessibility certification unless supported by genuine evidence.
+
+Clearly distinguish automated testing results from manual verification requirements.
+
+## 15. COMPLETION REPORT
+
+After implementation, provide a detailed and structured completion report titled:
+
+VibesRidge — Dynamic Visual Identity System V1.0 Completion Report (VR-DTS)
+
+The report must contain:
+
+1. Executive summary.
+2. Implementation objectives.
+3. Existing architecture assessment.
+4. Implemented theme architecture.
+5. Exact files created.
+6. Exact files modified.
+7. Final light-mode palette definitions.
+8. Final dark-mode palette definitions.
+9. Semantic design-token architecture.
+10. Automatic rotation behavior.
+11. User-controlled appearance functionality.
+12. Manual palette selection functionality.
+13. Preference persistence behavior.
+14. Offline functionality.
+15. Theme transition behavior.
+16. Reduced-motion implementation.
+17. Accessibility contrast measurements.
+18. Responsive design testing results.
+19. Automated testing results.
+20. Regression testing results.
+21. Authentication and authorization preservation.
+22. Ticketing and QR verification preservation.
+23. Payment configuration preservation.
+24. Database and environment configuration preservation.
+25. Performance considerations.
+26. Known limitations.
+27. Outstanding manual verification requirements.
+28. Complete acceptance criteria checklist.
+29. Production build status.
+30. Rollback instructions.
+
+Where screenshot capture is supported, provide screenshots of all eight theme and appearance combinations.
+
+Include representative desktop and mobile screenshots wherever reasonably possible.
+
+Do not claim successful screenshot capture, automated testing or manual testing unless actually performed.
+
+If any requirements cannot be implemented because of environmental limitations, explain the limitation clearly and identify the remaining work.
+
+## 16. FINAL VISUAL QUALITY REQUIREMENTS
+
+The final VibesRidge application must resemble a professionally designed, commercially publishable event discovery and ticketing platform.
+
+It must maintain one consistent brand identity despite rotating between four colour combinations.
+
+The application must not look like four unrelated websites switching between one another.
+
+Maintain consistent:
+
+- Typography.
+- Logo identity.
+- Navigation structure.
+- Layout hierarchy.
+- Component dimensions.
+- Border radii.
+- Button proportions.
+- Iconography.
+- Spacing.
+- Event card layouts.
+- User experience.
+- Functional behavior.
+
+Only the relevant semantic colour properties should change during automatic palette rotation.
+
+Use Deep Teal & Coral as the default theme and permanent branding foundation.
+
+Use Black & Champagne Gold to introduce luxury and exclusivity.
+
+Use Forest & Emerald to communicate nature, exploration and adventure.
+
+Use Midnight & Electric Purple to communicate entertainment, innovation and youthful energy.
+
+All four palettes must coexist within a unified and recognizable VibesRidge visual identity.
+
+Prioritize usability, readability, accessibility, performance, security and reliability over decorative effects.
+
+Do not compromise the application's operational integrity for visual improvements.
+
+Do not automatically deploy or publish the application.
+
+Proceed with the architecture inspection, controlled implementation, visual refinement, accessibility validation, automated testing, regression testing and comprehensive completion report.
+
+The final deliverable must be the fully implemented VibesRidge Dynamic Visual Identity System V1.0 (VR-DTS), ready for manual verification and subsequent release approval.

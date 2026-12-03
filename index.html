@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VibesRidge — Discover. Explore. Experience.</title>
+    <meta name="description" content="Discover. Explore. Experience. Discover events across Lesotho, buy tickets with M-Pesa or EcoCash, and scan QR tickets at the gate." />
+    <meta property="og:title" content="VibesRidge — Discover. Explore. Experience." />
+    <meta property="og:description" content="Discover. Explore. Experience. Discover events across Lesotho, buy tickets with M-Pesa or EcoCash, and scan QR tickets at the gate." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#12343B" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="VibesRidge" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var key = 'vibesridge_theme_preferences_v1';
+          var order = [
+            'deep-teal-coral',
+            'black-champagne-gold',
+            'forest-emerald',
+            'midnight-electric-purple'
+          ];
+          var now = Date.now();
+          var raw = window.localStorage ? window.localStorage.getItem(key) : null;
+          var parsed = raw ? JSON.parse(raw) : null;
+          var appearanceMode =
+            parsed && (parsed.appearanceMode === 'light' || parsed.appearanceMode === 'dark' || parsed.appearanceMode === 'system')
+              ? parsed.appearanceMode
+              : 'system';
+          var themeSelection =
+            parsed && (parsed.themeSelection === 'auto' || order.indexOf(parsed.themeSelection) !== -1)
+              ? parsed.themeSelection
+              : 'auto';
+          var anchor =
+            parsed && typeof parsed.anchorTimestamp === 'number' && isFinite(parsed.anchorTimestamp) && parsed.anchorTimestamp >= 0 && parsed.anchorTimestamp <= now
+              ? parsed.anchorTimestamp
+              : now;
+          var prefersDark =
+            typeof window.matchMedia === 'function' && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolvedMode =
+            appearanceMode === 'dark' || (appearanceMode === 'system' && prefersDark) ? 'dark' : 'light';
+          var palette =
+            themeSelection === 'auto'
+              ? order[Math.floor(Math.max(0, now - anchor) / 240000) % order.length]
+              : themeSelection;
+          var root = document.documentElement;
+          root.classList.toggle('dark', resolvedMode === 'dark');
+          root.dataset.vrPalette = palette;
+          root.dataset.vrMode = resolvedMode;
+          root.style.colorScheme = resolvedMode;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--vr-page-bg)] text-[var(--vr-text-primary)] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

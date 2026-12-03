@@ -1,0 +1,8 @@
+{
+  "name": "VibesRidge",
+  "description": "Discover. Explore. Experience. Event discovery, M-Pesa \u0026 EcoCash ticketing, QR ticket wallet, and gate scanner for Lesotho.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
